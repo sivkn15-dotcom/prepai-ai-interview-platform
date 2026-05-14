@@ -1,0 +1,6 @@
+{
+  "name": "PrepAI",
+  "description": "Futuristic AI-powered interview preparation platform with real-time analytics and personalized coaching.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
